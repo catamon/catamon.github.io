@@ -1,0 +1,1 @@
+I developed the Python pipeline for interlacing video frames and dithering them for a binary thermal printer. I also modeled how frame count and strip width affect the printed result.

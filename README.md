@@ -1,23 +1,40 @@
 # Catalina Monsalve Rodríguez · Portfolio
 
-Extract the archive and copy its contents into the GitHub Pages publishing folder, usually the repository root. Replace the old `index.html` when prompted. Keep `assets/`, `content/`, and `projects/` next to the new `index.html`.
+## Edit a project
+
+Each project lives in `projects/<project-name>/`. Its `index.html` controls the page layout, headings, and links. Edit the text files beside it to update the copy.
+
+| File | Where it appears |
+| --- | --- |
+| `description.txt` | Project card on the portfolio homepage |
+| `overview.txt` | Overview on the individual project page |
+| `contribution.txt` | My contribution section, where present |
+| `notes.txt` | Process and findings section, where present |
+| `caption.txt` | Image caption, where present |
+
+Use blank lines to separate paragraphs in `notes.txt`.
+
+Save photos and videos next to the project's `index.html`. From that page, reference the filename directly. From the portfolio homepage, use a path such as `projects/kinecam/photo.jpg`.
+
+```html
+<img src="photo.jpg" alt="Describe the photo">
+<video src="demo.mp4" controls preload="metadata"></video>
+```
+
+KineCAM and Digitalizing Water currently use external images. Update their image sources when you have local photos to use.
 
 ## Preview locally
 
-From the directory containing `index.html`:
+Run this command from the repository root and open http://localhost:8000.
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000. Serving the files over HTTP enables the inline text loader. When opening HTML directly from disk, use the project notes link to read the text file.
+The site loads the text files over HTTP. When opening an HTML file directly from disk, the text links let you open those files separately.
 
 ## Add a project
 
-1. Copy an existing page in `projects/` and give it a new filename.
-2. Edit the title and overview, then add the sections the project needs. Use a `figure` for a top image or a `section` for methods, results, or links. Put local images in `assets/` and reference them from the project page with `../assets/filename.jpg`.
-3. For long notes, add `content/project-name.txt` with blank lines between paragraphs. Copy the notes section and script tag from `projects/b-max.html`, then update both file paths in the notes section.
-4. Duplicate an `article` inside the project grid in `index.html`. Update its title, description, and link to the new page.
-5. Edit `assets/site.css` to update styling across the site.
-
-The draft links to public visuals for KineCAM and Digitalizing Water. Add public-safe visuals for the other projects when available.
+1. Copy an existing project folder under `projects/` and rename it.
+2. Edit its `index.html` and text files, and add its photos or videos. Remove sections and files the project does not use.
+3. Duplicate a project card in the root `index.html` and update its title, metadata, page link, and both references to `description.txt`.

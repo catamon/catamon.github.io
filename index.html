@@ -1,50 +1,181 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research &amp; Design · Catalina Monsalve Rodríguez</title>
-  <link rel="stylesheet" href="assets/site.css">
-  
-</head>
-<body>
-  <div class="shell">
-    <header>
-      <a href="index.html">Catalina Monsalve Rodríguez</a>
-      <nav aria-label="Main navigation"><a href="index.html#projects">Projects</a></nav>
-    </header>
-    <main><section class="hero site-intro" aria-labelledby="intro">
-  <h1 id="intro">Catalina Monsalve Rodríguez</h1>
-  <p>I work at the intersection of computational imaging, physiological sensing, and human–computer interaction. My projects range from an instant camera that prints animations to a webcam prototype that estimates pulse.</p>
-  <div class="refs">
-    <a href="https://www.behance.net/catalinmonsalv4">Behance</a>
-    <a href="https://www.youtube.com/@catalinamonsalve4512">YouTube</a>
-  </div>
-</section><section id="projects" aria-labelledby="work"><div class="section-head"><h2 id="work">Selected projects</h2></div><div class="grid"><article class="card lead">
-      <div><p class="meta">MIT CSAIL · SIGGRAPH 2022</p><h3><a href="projects/kinecam.html">KineCAM</a></h3><p>An instant camera that prints animated photographs. Sliding a striped transparency over the print reveals the individual frames.</p></div>
-      <a class="media" aria-label="View the KineCAM project" href="projects/kinecam.html"><img src="https://hcie.csail.mit.edu/research/kinecam/images/kinecam-thumbnail.png" alt="KineCAM prototype and printed kinegrams" width="960" height="600"></a>
-    </article>
-<article class="card">
-      <div><p class="meta">Intelligent Multimodal Interfaces · 2024</p><h3><a href="projects/b-max.html">B-MAX</a></h3><p>A team prototype that estimates pulse from webcam footage and records spoken responses to a symptom questionnaire.</p></div>
-      
-    </article>
-<article class="card">
-      <div><p class="meta">Medical Device Design · 2024</p><h3><a href="projects/proton-therapy.html">Patient positioning for proton therapy</a></h3><p>Our team explored how to register planning CT scans to two treatment-day X-rays for head and neck proton therapy.</p></div>
-      
-    </article>
-<article class="card">
-      <div><p class="meta">MIT EECS MEng thesis · 2024</p><h3><a href="projects/halftone.html">CMYK halftone angles</a></h3><p>I built a pipeline to compare 1,296 halftone angle combinations per image and tested how angle choices affected fidelity at low printing resolutions.</p></div>
-      
-    </article>
-<article class="card">
-      <div><p class="meta">MIT CSAIL SuperUROP · 2022–23</p><h3><a href="projects/print-by-numbers.html">Print by Numbers</a></h3><p>A tool for turning a photograph into a palette and layers for laser-cut printmaking stamps.</p></div>
-      
-    </article>
-<article class="card">
-      <div><p class="meta">Tangible Interfaces · 2023</p><h3><a href="projects/digitalizing-water.html">Digitalizing Water</a></h3><p>Our team built an installation for creating images from patterns in moving water. The interface records the changing surface and lets the user select and manipulate frames before those patterns disappear.</p></div>
-      
-    </article></div></section></main>
-    <footer><span>Catalina Monsalve Rodríguez</span></footer>
-  </div>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    >
+    <title>Research &amp; Design · Catalina Monsalve Rodríguez</title>
+    <link
+      rel="stylesheet"
+      href="assets/site.css"
+    >
+    <script
+      defer
+      src="assets/project-text.js"
+    ></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header>
+        <a href="index.html">Catalina Monsalve Rodríguez</a>
+        <nav aria-label="Main navigation">
+          <a href="index.html#projects">Projects</a>
+        </nav>
+      </header>
+      <main>
+        <section
+          class="hero site-intro"
+          aria-labelledby="intro"
+        >
+          <h1 id="intro">Catalina Monsalve Rodríguez</h1>
+          <p>
+            I work at the intersection of computational imaging, physiological sensing, and
+            human–computer interaction. My projects range from an instant camera that prints
+            animations to a webcam prototype that estimates pulse.
+          </p>
+          <div class="refs">
+            <a href="https://www.behance.net/catalinmonsalv4">Behance</a>
+            <a href="https://www.youtube.com/@catalinamonsalve4512">YouTube</a>
+          </div>
+        </section>
+
+        <section
+          id="projects"
+          aria-labelledby="work"
+        >
+          <div class="section-head">
+            <h2 id="work">Selected projects</h2>
+          </div>
+          <div class="grid">
+            <article class="card lead">
+              <div>
+                <p class="meta">MIT CSAIL · SIGGRAPH 2022</p>
+                <h3>
+                  <a href="projects/kinecam/index.html">KineCAM</a>
+                </h3>
+                <p
+                  data-text-source="projects/kinecam/description.txt"
+                  data-text-format="inline"
+                >
+                  <a
+                    class="text-source"
+                    href="projects/kinecam/description.txt"
+                  >Read the project description</a>
+                </p>
+              </div>
+              <a
+                class="media"
+                aria-label="View the KineCAM project"
+                href="projects/kinecam/index.html"
+              >
+                <img
+                  src="https://hcie.csail.mit.edu/research/kinecam/images/kinecam-thumbnail.png"
+                  alt="KineCAM prototype and printed kinegrams"
+                  width="960"
+                  height="600"
+                >
+              </a>
+            </article>
+
+            <article class="card">
+              <div>
+                <p class="meta">Intelligent Multimodal Interfaces · 2024</p>
+                <h3>
+                  <a href="projects/b-max/index.html">B-MAX</a>
+                </h3>
+                <p
+                  data-text-source="projects/b-max/description.txt"
+                  data-text-format="inline"
+                >
+                  <a
+                    class="text-source"
+                    href="projects/b-max/description.txt"
+                  >Read the project description</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <p class="meta">Medical Device Design · 2024</p>
+                <h3>
+                  <a href="projects/proton-therapy/index.html">
+                    Patient positioning for proton therapy
+                  </a>
+                </h3>
+                <p
+                  data-text-source="projects/proton-therapy/description.txt"
+                  data-text-format="inline"
+                >
+                  <a
+                    class="text-source"
+                    href="projects/proton-therapy/description.txt"
+                  >Read the project description</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <p class="meta">MIT EECS MEng thesis · 2024</p>
+                <h3>
+                  <a href="projects/halftone/index.html">CMYK halftone angles</a>
+                </h3>
+                <p
+                  data-text-source="projects/halftone/description.txt"
+                  data-text-format="inline"
+                >
+                  <a
+                    class="text-source"
+                    href="projects/halftone/description.txt"
+                  >Read the project description</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <p class="meta">MIT CSAIL SuperUROP · 2022–23</p>
+                <h3>
+                  <a href="projects/print-by-numbers/index.html">Print by Numbers</a>
+                </h3>
+                <p
+                  data-text-source="projects/print-by-numbers/description.txt"
+                  data-text-format="inline"
+                >
+                  <a
+                    class="text-source"
+                    href="projects/print-by-numbers/description.txt"
+                  >Read the project description</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <p class="meta">Tangible Interfaces · 2023</p>
+                <h3>
+                  <a href="projects/digitalizing-water/index.html">Digitalizing Water</a>
+                </h3>
+                <p
+                  data-text-source="projects/digitalizing-water/description.txt"
+                  data-text-format="inline"
+                >
+                  <a
+                    class="text-source"
+                    href="projects/digitalizing-water/description.txt"
+                  >Read the project description</a>
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <span>Catalina Monsalve Rodríguez</span>
+      </footer>
+    </div>
+  </body>
 </html>

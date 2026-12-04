@@ -1,0 +1,1 @@
+Our team built an installation for creating images from patterns in moving water. The interface records the changing surface and lets the user select and manipulate frames before those patterns disappear.

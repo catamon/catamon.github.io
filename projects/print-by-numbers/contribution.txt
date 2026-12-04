@@ -1,0 +1,1 @@
+I used K-means color quantization to build the layer-generation pipeline and explored how blur and downsampling could reduce details too small to fabricate. Early trials used wood and rubber stamps.

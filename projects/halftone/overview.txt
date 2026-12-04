@@ -1,0 +1,1 @@
+I built a pipeline to compare 1,296 halftone angle combinations per image and tested how angle choices affected fidelity at low printing resolutions.
