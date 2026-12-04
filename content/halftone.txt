@@ -1,0 +1,3 @@
+I developed a computational pipeline to evaluate 1,296 CMYK halftone angle configurations per source image and compare each simulated output against its original. The experiment asked whether conventional fixed angles offered the best image fidelity at low printing resolutions.
+
+Configurations using distinct angles for each channel generally performed better than configurations with repeated angles. The results also suggested that a horizontal black screen could improve similarity for images with a high proportion of black pixels.

@@ -1,0 +1,5 @@
+I proposed a mouthguard with four radiopaque fiducials, using the stability of the upper teeth relative to the skull to establish a consistent anatomical reference. The fiducials were designed to appear in both the planning CT and the orthogonal X-rays.
+
+I implemented brightness segmentation and K-means clustering to identify fiducial centers, reconstructed their spatial coordinates, and matched them across imaging modalities. The resulting correspondences provided a six-degree-of-freedom positioning correction.
+
+Preliminary tests of automatic alignment produced mean translational errors of 1–1.5 mm and mean rotational errors of 2.7–9.4° across axes. The project targets were 1 mm and 1°.

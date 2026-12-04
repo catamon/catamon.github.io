@@ -1,0 +1,5 @@
+The pulse pipeline measured subtle changes in facial skin color from webcam footage. I used OpenCV to process the video and a Fourier transform to estimate pulse from the resulting time series. I also developed the spoken questionnaire and speech-to-text workflow.
+
+During testing, the estimate sometimes locked to a single rate across users. We suspected lighting flicker was producing a competing frequency peak. Adjusting the ring light’s brightness and warmth reduced the effect in our setup.
+
+In the course evaluation, 19 of 25 recordings fell within the range measured by a finger oximeter during the recording. For the six estimates outside that range, the mean distance to the nearest boundary was 6.2 beats per minute.
