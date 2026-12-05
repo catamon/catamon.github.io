@@ -42,3 +42,72 @@ footer{padding:1.2rem 0 2rem;border-top:1px solid var(--line);color:var(--muted)
 .site-intro { padding-bottom: clamp(2rem, 5vw, 4rem); }
 .site-intro h1 { font-size: clamp(3rem, 7.8vw, 6.8rem); }
 
+.collection section { margin-bottom: 2.5rem; }
+.collection figure { margin: 1rem 0 0; order: 0; }
+.filter-gallery {
+  display: grid;
+  gap: .5rem;
+  margin: .5rem 0;
+}
+.filter-gallery-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+}
+.filter-gallery img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+.filter-gallery-row + .filter-gallery-row img {
+  aspect-ratio: 3 / 2;
+}
+.deflation-gallery,
+.deflation-gallery-row {
+  display: grid;
+  gap: .5rem;
+}
+.deflation-gallery {
+  grid-template-columns: minmax(0, 1fr);
+}
+.deflation-gallery-row {
+  /* Proportional widths give the three originals the same height. */
+  grid-template-columns: minmax(0, .562555fr) minmax(0, .647118fr) minmax(0, .75fr);
+}
+.collection .media iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1192 / 733;
+  border: 0;
+}
+.collection .media .wide-video {
+  aspect-ratio: 1192 / 670;
+}
+.window-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  margin-top: .5rem;
+}
+.breath-down-photos {
+  display: grid;
+  grid-template-columns: minmax(0, 9fr) repeat(3, minmax(0, 16fr));
+  gap: .5rem;
+  margin-top: .5rem;
+}
+.eco-gar-render {
+  /* Crop the white strip below the diagram at its original y=692 boundary. */
+  aspect-ratio: 1056 / 692;
+  overflow: hidden;
+  border-radius: .2rem;
+}
+.eco-gar-render img {
+  border-radius: 0;
+}
+.eco-gar-plans {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem;
+  margin-top: .5rem;
+}
+nav a[aria-current="page"] { text-decoration-thickness: .12em; }

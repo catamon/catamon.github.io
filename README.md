@@ -38,3 +38,10 @@ The site loads the text files over HTTP. When opening an HTML file directly from
 1. Copy an existing project folder under `projects/` and rename it.
 2. Edit its `index.html` and text files, and add its photos or videos. Remove sections and files the project does not use.
 3. Duplicate a project card in the root `index.html` and update its title, metadata, page link, and both references to `description.txt`.
+
+## Edit More Work
+
+The collection page is `more-work/index.html`. Each card draws its copy from
+`more-work/<slug>/description.txt`. Store any images, videos, or optional
+`caption.txt` in that same folder and reference them from the collection page
+with paths such as `<slug>/photo.jpg`.

@@ -1,0 +1,1 @@
+My team built a remote workout prototype for people exercising alone or together. It calibrated heart-rate ranges for each participant and used those ranges to provide feedback and select music at different tempos.

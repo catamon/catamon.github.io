@@ -1,0 +1,1 @@
+I designed a space for taking a nap and used heart-rate readings to change the room’s light color. The project explores how a physiological measurement can become ambient feedback.

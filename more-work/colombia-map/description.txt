@@ -1,0 +1,1 @@
+I built a p5.js map of places I’ve visited in Colombia, combining geographic coordinates, photographs, and personal notes. I designed the map so visitors could select a location and see its story.

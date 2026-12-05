@@ -1,0 +1,1 @@
+I extracted amplitude and frequency from audio in Python and mapped them to a C++ spring-mesh simulation. Amplitude drives the mesh’s movement, and frequency changes its color.

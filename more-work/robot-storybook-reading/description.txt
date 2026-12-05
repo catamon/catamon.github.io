@@ -1,0 +1,1 @@
+I developed a PyQt teleoperation interface for a robot that joined a parent and child during storybook reading. I added search and autocomplete and used semantic similarity to rank emojis relevant to the story text.

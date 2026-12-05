@@ -1,0 +1,1 @@
+I used Python and Processing to transform photographs associated with three Colombian celebrations: Carnaval de Barranquilla, Carnaval de Negros y Blancos, and Día de las Velitas. The collection explores how digital filters change the appearance of familiar cultural imagery.
